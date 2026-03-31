@@ -1,0 +1,12 @@
+node_modules
+dist
+.env
+.env.local
+.env.*
+apikey.env.local
+node_modules/
+dist/
+.env
+.env.local
+.env.*
+apikey.env.local
